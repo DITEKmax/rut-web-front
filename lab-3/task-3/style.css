@@ -1,0 +1,104 @@
+/* Base font size */
+html, body {
+    font-size: 20px;
+}
+
+/* Reset margins and paddings */
+body, ul, ol, li, h1, h2, h3, h4, h5, h6, p, a {
+    margin: 0;
+    padding: 0;
+}
+
+/* Body horizontal padding */
+body {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* Header bottom padding and border */
+header {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid MidnightBlue;
+}
+
+/* Footer top padding and border */
+footer {
+    padding-top: 1rem;
+    border-top: 2px solid MidnightBlue;
+}
+
+/* Aside link */
+aside a {
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 2px solid MidnightBlue;
+    background: MidnightBlue;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+aside a:hover {
+    background: white;
+    color: MidnightBlue;
+}
+
+/* Paddings inside sections */
+section p,
+section h1, section h2, section h3, section h4, section h5, section h6,
+section ul, section ol {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* Extra left padding for lists inside sections */
+section ul,
+section ol {
+    padding-left: 3rem;
+}
+
+/* Article margin and styling */
+article {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 2rem;
+    background: RoyalBlue;
+    padding: 0.5rem 2rem;
+}
+
+/* Article headings */
+article h3 {
+    text-transform: uppercase;
+    color: white;
+}
+
+/* All headings uppercase */
+h1, h2, h3, h4, h5, h6 {
+    text-transform: uppercase;
+}
+
+/* NAV links */
+nav a {
+    color: MidnightBlue;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: RoyalBlue;
+}
+
+/* Remove list markers */
+ul, ol {
+    list-style: none;
+}
+
+/* Images */
+img {
+    width: 250px;
+    border-radius: 2rem;
+    border: 2px solid MidnightBlue;
+}

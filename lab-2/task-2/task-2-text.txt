@@ -1,0 +1,10 @@
+Name	ID	Membership Dates	Balance
+Joined	Canceled
+Margaret Nguyen	427311	June 3, 2010	n/a	0.00
+Chris Evance	479546	November 30, 2010	n/a	22.00
+Edvard Galinski	533175	January 13, 2011	April 8, 2017	37.00
+Dennis Petrov	533879	February 28, 2011	n/a	45.00
+Sarah Gilbert	543187	August 9, 2011	May 9, 2020	29.00
+Hoshi Nakamura	601942	July 23, 2012	n/a	15.00
+Karen Rue	617264	September 23, 2014	July 17,2015	36.00
+Total balance	184.00

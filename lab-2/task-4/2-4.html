@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Ditkovskiy Maxim & Kurtceva Varvara">
+        <title>Registration page</title>
+    </head>
+    <body>
+        <section>
+            <form action="" method="post">
+                <fieldset>
+                    <legend>Регистрация</legend>
+
+                    <label for="email">Почта</label>
+                    <input type="email" id="email" name="email" placeholder="некоторая@почта.рф" required autofocus>
+
+                    <br>
+
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" placeholder="123456" minlength="6" required>
+
+                    <br>
+
+                    <label for="man">Мужской</label>
+                    <input type="radio" id="man" name="gender" value="man" checked required>
+                    <input type="radio" id="woman" name="gender" value="woman" required>
+                    <label for="woman">Женский</label>
+
+                    <br>
+
+                    <textarea id="about" name="about" rows="10" placeholder="Добавьте пару слов о себе..."></textarea>
+
+                    <br>
+
+                    <input type="checkbox" id="checkbox" name="checkbox" required>
+                    <label for="checkbox">Я соглашаюсь принимать абсолютно всю рекламу</label>
+
+                    <br>
+
+                    <button type="button" id="register" disabled>Зарегистрироваться</button>
+                </fieldset>
+            </form>
+        </section>
+    </body>
+</html>

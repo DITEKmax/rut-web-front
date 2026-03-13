@@ -1,0 +1,8 @@
+White
+MidnightBlue
+MediumAquamarine
+Salmon
+RoyalBlue
+Teal
+FireBrick
+Black

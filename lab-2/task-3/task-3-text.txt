@@ -1,0 +1,12 @@
+a	required	number	10
+
+operator	required
+
+addition	+
+subtraction	-
+multiplication	x
+division	/
+
+b	required	number	5
+
+result	Программирование - это не весело :(
