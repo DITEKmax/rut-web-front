@@ -1,0 +1,36 @@
+html{
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+table{
+    border-spacing: 0;
+}
+
+table, td, th{
+    border: 1px solid rgb(25, 25, 112);
+}
+
+table td:last-child, table thead tr:first-child th:last-child {
+    text-align: right;
+}
+
+table thead th, table tfoot td{
+    text-transform: uppercase;
+    color: white;
+    background-color: rgb(25, 25, 112);
+    border: 1px solid white;
+}
+
+tbody tr:nth-child(2n){
+    background-color: rgb(65, 105, 225);
+}
+
+tbody td, thead th, tfoot td{
+    padding: 10px;
+    margin: 0;
+}
+
+tbody tr:hover{
+    color: white;
+    background-color: darkgray ;
+}

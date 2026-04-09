@@ -1,0 +1,22 @@
+body, h1, a, span {
+    padding: 10px;
+}
+
+h1 {
+    background-color: RoyalBlue;
+    display: inline;
+}
+
+span {
+    background-color: MidnightBlue;
+    color: white;
+    display: inline-block;
+}
+
+a {
+    background-color: MidnightBlue;
+    color: white;
+    text-transform: uppercase;
+    display: block;
+}
+

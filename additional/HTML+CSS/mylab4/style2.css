@@ -1,0 +1,27 @@
+h2 {
+    width: 200px;
+    margin: 0;
+    padding: 1rem;
+    background-color: royalblue;
+    color: midnightblue;
+    border: 5px double midnightblue;
+}
+
+ol, ul {
+    list-style-position: inside;
+    border: 1px solid midnightblue;
+}
+
+li::marker {
+    color: midnightblue;
+}
+
+section:first-child h2, section:last-child h2 {
+    float: right;
+    margin-left: 1rem;
+}
+
+section:nth-child(2) h2 {
+    float: left;
+    margin-right: 1rem; 
+}

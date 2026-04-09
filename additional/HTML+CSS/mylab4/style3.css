@@ -1,0 +1,125 @@
+html {
+    font-size: 20px;
+}
+
+html, body, ul, ol, li, p, article, a, h1, h3 {
+    margin: 0;
+    padding: 0;
+}
+
+ol {
+    list-style-position: inside;
+}
+
+a {
+    text-decoration: none;
+}
+
+header h1 {
+    text-transform: uppercase;
+    display: inline-block;
+    max-width: 500px;
+}
+
+h1, h3 {
+    text-transform: uppercase;
+}
+
+body {
+    padding: 0 2rem;
+}
+
+header {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #191970;
+}
+
+footer {
+    padding-top: 1rem;
+    border-top: 2px solid #191970;
+}
+
+article {
+    margin: 0.5rem 0;
+    border-radius: 2rem;
+    background-color: #4169E1;
+    position: relative;
+}
+
+aside {
+    position: fixed;
+    bottom: 2rem;
+    right: 1rem;
+}
+
+
+
+header nav {
+    width: calc(100% - 500px);
+    text-align: right;
+    display: inline-block;
+
+}
+
+header nav li {
+    display: inline;
+}
+
+article h1, article h3, article p, article ol {
+    padding: 0.5rem 2rem;
+}
+
+article ol {
+    padding-left: 3rem;
+}
+
+article h1, article h3 {
+    color: white;
+}
+
+nav a {
+    color: #191970;
+}
+
+aside a {
+    display: inline-block;
+    padding: 1rem;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 2rem;
+    border: 2px solid #191970;
+    background-color: #191970;
+}
+
+nav li {
+    list-style: none;
+}
+
+img {
+    width: 250px;
+    border-radius: 2rem;
+    border: 2px solid #191970;
+}
+
+article img {
+    margin-right: 2rem;
+    float: left;
+
+
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #4169E1;
+}
+
+aside a:hover {
+    background-color: white;
+    color: #191970;
+}
+
+article::after {
+    content: "";        
+    display: block;         
+    clear: both;           
+}

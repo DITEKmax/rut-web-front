@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Ditkovskiy trying html">
+        <title>Registration page</title>
+    </head>
+
+    <body>
+        <section>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Регистрация</legend>
+
+                    <label for="email">Почта</label>
+                    <input id="email" type="email" autofocus placeholder="некоторая@почта.рф" required>
+                    <br>
+
+                    <label for="password">Пароль</label>
+                    <input id="password" type="password" placeholder="123456" minlength="6" required>
+                    <br>
+
+                    <label for="man">Мужской</label>
+                    <input type="radio" name="gender" id="man" value="man" checked>
+                    <input type="radio" name="gender" id="woman" value="woman">
+                    <label for="woman">Женский</label>
+                    <br>
+
+                    <textarea name="about" id="about" rows="10" placeholder="Добавьте пару слов о себе..."></textarea>
+                    <br>
+
+                    <input id="checkbox" type="checkbox" required>
+                    <label for="checkbox">Я соглашаюсь принимать абсолютно всю рекламу</label>
+                    <br>
+
+                    <button id="register" type="submit" disabled>Зарегистрироваться</button>
+                </fieldset>
+            </form>
+        </section>
+    </body>
+</html>
