@@ -1,0 +1,127 @@
+html {
+    font-size: 20px;
+}
+
+html, body, ul, ol, li, p, article, a, h1, h3 {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 1rem 2rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1, h3 {
+    text-transform: uppercase;
+    max-width: 500px;
+}
+
+header {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #191970;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: #191970;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #4169E1;
+}
+
+nav li {
+    list-style: none;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0.5rem;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: calc(50% - 2rem);
+    margin: 0.5rem 1rem;
+    border-radius: 2rem;
+    background-color: #4169E1;
+}
+
+article h1, article h3, article p, article ol {
+    padding: 0.5rem 2rem;
+}
+
+article ol {
+    padding-left: 3rem;
+}
+
+article h1, article h3 {
+    color: white;
+}
+
+img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 2rem 2rem 0 0;
+    border: 2px solid #191970;
+}
+
+aside {
+    position: fixed;
+    bottom: 2rem;
+    right: 1rem;
+}
+
+aside a {
+    display: inline-block;
+    padding: 1rem;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 2rem;
+    border: 2px solid #191970;
+    background-color: #191970;
+}
+
+aside a:hover {
+    background-color: white;
+    color: #191970;
+}
+
+footer {
+    padding-top: 1rem;
+    border-top: 2px solid #191970;
+}
+
+article img {
+    order: -1;
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 2rem 2rem 0 0;
+    border: 2px solid #191970;
+    box-sizing: border-box;
+}

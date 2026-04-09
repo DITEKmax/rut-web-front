@@ -1,0 +1,158 @@
+html, body {
+    font-size: 20px;
+}
+
+body, ul, ol, li, h1, h2, h3, h4, h5, h6, p, a {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+header {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid MidnightBlue;
+    display: table;  
+    width: 100%;
+    table-layout: fixed;
+}
+
+header h1 {
+    max-width: 500px;
+    display: table-cell;
+    vertical-align: bottom;
+    padding-right: 1rem;  
+    width: 500px;  
+}
+
+header nav {
+    display: table-cell;
+    vertical-align: bottom;
+    width: auto;
+    text-align: right;  
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header nav li {
+    display: inline;
+}
+
+header nav a {
+    color: MidnightBlue;
+    text-decoration: none;
+    padding: 0 0.5rem;
+}
+
+
+footer {
+    padding-top: 1rem;
+    border-top: 2px solid MidnightBlue;
+}
+
+aside a {
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 2px solid MidnightBlue;
+    background: MidnightBlue;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+aside {
+    position: fixed;
+    bottom: 2rem;
+    right: 1rem;
+}
+
+aside a:hover {
+    background: white;
+    color: MidnightBlue;
+}
+
+
+article {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 2rem;
+    background: RoyalBlue;
+    padding: 0rem 2rem 0rem 0;
+    overflow: hidden;
+}
+
+article::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+article h3 {
+    text-transform: uppercase;
+    color: white;
+    padding: 0 0 0.5rem 0;
+    margin: 0;
+}
+
+article p, article ol {
+    padding: 0.5rem 0 0.5rem 0rem;
+    margin: 0 0 0 1rem;
+}
+
+article ol {
+    padding-left: 3rem;
+}
+
+img {
+    width: 250px;
+    border-radius: 2rem;
+    border: 2px solid MidnightBlue;
+    float: left;
+    margin: 0 1rem 0 0;
+    display: block;
+    
+    
+}
+
+h1, h2, h4, h5, h6 {
+    text-transform: uppercase;
+    margin: 0;
+    
+}
+
+article h3{
+    text-transform: uppercase;
+    color: white;
+    padding-top: 1rem;
+    padding-bottom: 0.25rem;
+    margin: 0;
+}
+
+nav a {
+    color: MidnightBlue;
+    text-decoration: none;
+}
+
+
+nav a:hover {
+    text-decoration: underline;
+    color: RoyalBlue;
+}
+
+ul {
+    list-style: none;
+}
+
+ol {
+    list-style: decimal inside;
+    padding-left: 2rem;
+    margin-left: 1rem;
+}
